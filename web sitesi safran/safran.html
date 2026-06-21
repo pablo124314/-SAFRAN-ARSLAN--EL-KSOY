@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safran Dünyası</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+scroll-behavior:smooth;
+}
+
+header{
+background:linear-gradient(90deg,#7b5600,#f4b400);
+padding:15px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-around;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:12px;
+border-radius:10px;
+transition:0.5s;
+}
+
+nav a:hover{
+background:black;
+transform:scale(1.1);
+}
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.7)),
+url("https://upload.wikimedia.org/wikipedia/commons/0/0c/Saffron_Crocus_sativus.jpg");
+
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+button{
+
+padding:15px;
+border:none;
+background:gold;
+margin-top:20px;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
+
+section{
+padding:60px;
+}
+
+.cards{
+
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+
+background:#1d1d1d;
+padding:20px;
+border-radius:15px;
+flex:1;
+min-width:300px;
+transition:0.5s;
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 0 25px gold;
+
+}
+
+.product{
+
+border:2px solid gold;
+
+}
+
+.product button:hover{
+
+background:white;
+
+}
+
+img{
+
+width:100%;
+border-radius:15px;
+
+}
+
+footer{
+
+text-align:center;
+padding:40px;
+
+}
+
+.gazi{
+
+font-size:45px;
+font-weight:bold;
+background:linear-gradient(to right,gold,orange,white);
+-webkit-background-clip:text;
+color:transparent;
+letter-spacing:5px;
+text-shadow:0 0 25px gold;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<a href="#bilgi">Bilgiler</a>
+<a href="#urun">Ürünler</a>
+<a href="#galeri">Görseller</a>
+<a href="#iletisim">İletişim</a>
+
+</nav>
+
+</header>
+
+<div class="hero">
+
+<h1>🌸 SAFRAN DÜNYASI</h1>
+
+<p>Doğanın altını şimdi seninle.</p>
+
+<button onclick="document.getElementById('urun').scrollIntoView()">
+
+Ürünleri İncele
+
+</button>
+
+</div>
+
+
+<section id="bilgi">
+
+<h1 style="text-align:center;margin-bottom:40px;">
+Safran Hakkında Bilgiler
+</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>🌸 Safran Nedir?</h2>
+
+<br>
+
+<p>
+
+Safran (Crocus sativus), dünyanın en değerli baharatlarından biridir.
+Safran çiçeğinin kırmızı ipliksi bölümleri toplanıp kurutularak elde edilir.
+Çok zahmetli şekilde üretildiği için "Kırmızı Altın" olarak adlandırılır.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>🍽️ Safran Nerelerde Kullanılır?</h2>
+
+<br>
+
+<p>
+
+• Pilavlar<br>
+• Tatlılar<br>
+• Çaylar<br>
+• Kozmetik ürünleri<br>
+• Parfümler<br>
+• Gıda renklendiricileri<br>
+• Özel yemek tarifleri<br>
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>⭐ Neden Bu Kadar Değerli?</h2>
+
+<br>
+
+<p>
+
+Yaklaşık 70.000 safran çiçeğinden çok az miktarda ürün elde edilir.
+Toplama işlemi tamamen el ile yapılır ve oldukça zahmetlidir.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="urun">
+
+<h1 style="text-align:center;margin-bottom:40px;">
+Ürünlerimiz
+</h1>
+
+<div class="cards">
+
+<div class="card product">
+
+<h2>Premium Safran 1g</h2>
+
+<br>
+
+<p>₺299</p>
+
+<br>
+
+<button onclick="alert('Ürün Sepete Eklendi')">
+
+Sepete Ekle
+
+</button>
+
+</div>
+
+
+<div class="card product">
+
+<h2>Premium Safran 5g</h2>
+
+<br>
+
+<p>₺999</p>
+
+<br>
+
+<button onclick="alert('Ürün Sepete Eklendi')">
+
+Sepete Ekle
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="galeri">
+
+<h1 style="text-align:center;margin-bottom:40px;">
+Safran Görselleri
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Saffron_Crocus_sativus.jpg">
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/SaffronRice.jpg">
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Saffron_spice.jpg">
+</div>
+
+</div>
+
+</section>
+
+
+<section id="iletisim">
+
+<h1>İletişim</h1>
+
+<br>
+
+<p>📧 Gmail: celiksoyibrahim22@gmail.com</p>
+
+<br>
+
+<p>📱 Telefon: 05061947871</p>
+
+</section>
+
+
+<footer>
+
+<div class="gazi">
+
+GAZİ ARSLAN
+
+</div>
+
+</footer>
+
+
+</body>
+</html>
